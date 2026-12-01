@@ -6,6 +6,14 @@ product: architecture, backend, testing, store release, and what happens after l
 
 🌐 [hrvojebencik.dev](https://hrvojebencik.dev)
 
+### Featured: [Oboje](https://github.com/hrvojeBencik/oboje)
+
+Shared lists, money and calendar for couples ([oboje.app](https://oboje.app/)). A local-first Flutter app: the UI
+works against SQLite (Drift) and a sync engine with an outbox, Realtime channels and a periodic pull keeps both
+phones in step with Supabase. Postgres with row-level security on every table, five tested Deno edge functions,
+batched partner push notifications through FCM, an iOS widget, 8 languages, and about 75k lines of Dart with
+209 test files.
+
 ### Open source
 
 | Project | What it is | Stack |
